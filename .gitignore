@@ -1,0 +1,5 @@
+ontvangen/
+opnames/
+.venv/
+__pycache__/
+*.pyc
