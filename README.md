@@ -35,6 +35,14 @@ ook zonder hun begin.
 Decodeert SSTV live uit de systeemaudio van Windows, dus uit wat je browser afspeelt. Een
 virtuele audiokabel is niet nodig. WAV-bestanden kunnen ook.
 
+## Voorbeelden
+
+Drie beelden die deze decoder live via een WebSDR heeft ontvangen:
+
+| Scottie S1, 22-12-2026 | Martin M1, 22-12-2026 | Martin M1, 21-12-2026 |
+| :---: | :---: | :---: |
+| ![Scottie S1](voorbeelden/sstv_2026-12-22_210049_Scottie-S1.png) | ![Martin M1](voorbeelden/sstv_2026-12-22_102631_Martin-M1.png) | ![Martin M1](voorbeelden/sstv_2026-12-21_205217_Martin-M1.png) |
+
 ## Installeren
 
 Nodig: Windows en Python 3.13 (64-bit). In deze map staat al een ingerichte omgeving, `.venv`.
